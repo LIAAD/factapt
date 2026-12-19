@@ -1,0 +1,2 @@
+# Exact versions with which this code was tested (Python 3.12+). The rest is the standard library.
+python-dotenv==1.2.2

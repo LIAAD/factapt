@@ -1,0 +1,19 @@
+# Stored FACT-PT runs, LUSA text and model answers: not redistributable (see README.md).
+data/
+outputs/
+*.json
+*.jsonl
+*.csv
+
+# Credentials (OpenRouter key, endpoint keys).
+.env
+.env.*
+
+# Python caches and environments.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS files.
+.DS_Store

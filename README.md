@@ -36,6 +36,7 @@ The experimental code is organised by stage. Each included stage has its own REA
 | Evidence retrieval | [`Evidence Retrieval/`](Evidence%20Retrieval/) |
 | Document relevance and Claim-Evidence Entailment | [`Document Relevance and Claim-Evidence Entailment/`](Document%20Relevance%20and%20Claim-Evidence%20Entailment/) |
 | Structured fact-checking article generation | [`Article Generation/`](Article%20Generation/) |
+| Simple RAG baseline for the final verdict | [`RAG Baseline/`](RAG%20Baseline/) |
 
 ## How the stages connect
 
@@ -170,10 +171,8 @@ This is an academic work that may be used by third parties provided that interna
 
 License granted to users of this work:
 
-[![CC BY-NC-ND](https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-nd.png)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 
-**Attribution-NonCommercial-NoDerivatives**
+**Apache License 2.0** (see [`LICENSE`](LICENSE))
 
-**CC BY-NC-ND**
-
-<https://creativecommons.org/licenses/by-nc-nd/4.0/>
+<https://www.apache.org/licenses/LICENSE-2.0>
